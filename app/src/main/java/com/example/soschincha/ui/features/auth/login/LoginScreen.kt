@@ -1,4 +1,4 @@
-package com.example.soschincha.ui.features.auth
+package com.example.soschincha.ui.features.auth.login
 
 
 import androidx.compose.material3.Icon
@@ -10,11 +10,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.CrisisAlert
 import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.SupportAgent
 import androidx.compose.material3.*
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.runtime.*
@@ -32,7 +30,6 @@ import com.example.soschincha.ui.theme.SOSChinchaTheme
 import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.VisualTransformation
 import com.example.soschincha.ui.theme.Blanco
@@ -113,7 +110,6 @@ fun AvatarSection(
             .background(color = ROscuro, CircleShape)
             .padding(10.dp),
     ) {
-        // Fondo Gris del avatar
         Box(
             modifier = Modifier
                 .fillMaxSize()
@@ -165,8 +161,8 @@ fun FormSection(
     ) {
         Text(
             text = "Iniciar Sesión",
-            color = Color.Black,
-            fontWeight = FontWeight.Medium,
+            color = ROscuro,
+            fontWeight = FontWeight.Bold,
             fontFamily = PoppinsFontFamily,
             fontSize = 26.sp,
             modifier = Modifier.padding(bottom = 16.dp)
@@ -181,7 +177,7 @@ fun FormSection(
             placeholder = { Text("") },
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = 16.dp),
+                .padding(bottom = 10.dp),
             shape = RoundedCornerShape(12.dp),
             leadingIcon = {
                 Icon(
@@ -238,7 +234,7 @@ fun FormSection(
             },
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = 16.dp),
+                .padding(bottom = 10.dp),
 
             shape = RoundedCornerShape(12.dp),
             keyboardOptions = KeyboardOptions(
@@ -305,39 +301,48 @@ fun FormSection(
                 modifier = Modifier.clickable { /* Lógica para recuperar contraseña */ }
             )
         }
-        Spacer(Modifier.height(25.dp))
+        Spacer(Modifier.height(30.dp))
 
         Button(
             onClick = onLoginClick,
             colors = ButtonDefaults.buttonColors(containerColor = ROscuro),
             modifier = Modifier
-                .width(200.dp)
-                .height(50.dp),
+                .fillMaxWidth()
+                .height(48.dp),
             shape = RoundedCornerShape(12.dp)
         ) {
             Text(
-                text = "INGRESAR",
+                text = "Ingresar",
                 color = Color.White,
                 fontWeight = FontWeight.Medium,
+                fontFamily = PoppinsFontFamily,
                 fontSize = 16.sp
             )
         }
-        Spacer(Modifier.height(25.dp))
-
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.Center,
+        Spacer(Modifier.height(20.dp))
+        TextButton(
+            onClick = { onRegisterClick() },
+            colors = ButtonDefaults.buttonColors(containerColor = Color.Transparent),
+            modifier = Modifier
+                .fillMaxWidth(),
+            shape = RoundedCornerShape(12.dp)
         ) {
-            Text(text = "¿No tienes una cuenta? ", color = Color.Black, fontSize = 14.sp)
+            Text(
+                text = "¿No tienes una cuenta? ",
+                color = Color.Black,
+                fontSize = 14.sp,
+                fontWeight = FontWeight.Medium,
+                fontFamily = PoppinsFontFamily,
+            )
             Text(
                 text = "Registrate",
                 color = ROscuro,
-                fontWeight = FontWeight.Medium, // Un poco más de peso destaca mejor
+                fontWeight = FontWeight.Medium,
+                fontFamily = PoppinsFontFamily,// Un poco más de peso destaca mejor
                 fontSize = 14.sp,
-                modifier = Modifier.clickable { onRegisterClick() }
             )
         }
-
+/*
         Spacer(Modifier.height(20.dp))
         Row(
             modifier = Modifier
@@ -361,7 +366,12 @@ fun FormSection(
                         tint = ROscuro
                     )
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Soporte", color = ROscuro, fontWeight = FontWeight.Medium, fontSize = 16.sp)
+                    Text(
+                        "Soporte",
+                        color = ROscuro,
+                        fontWeight = FontWeight.Medium,
+                        fontSize = 16.sp
+                    )
                 }
             }
 
@@ -382,12 +392,19 @@ fun FormSection(
                         tint = ROscuro
                     )
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Llamar", color = ROscuro, fontWeight = FontWeight.Medium, fontSize = 16.sp)
+                    Text(
+                        "Llamar",
+                        color = ROscuro,
+                        fontWeight = FontWeight.Medium,
+                        fontSize = 16.sp
+                    )
                 }
             }
         }
+ */
     }
 }
+//@Preview(showBackground = true, device = "id:pixel_3", showSystemUi = true, fontScale = 1.1f)
 
 // --- 4. PREVIEW (Para ver el diseño en el editor) ---
 @Preview(showBackground = true, device = "id:pixel_6")

@@ -1,16 +1,17 @@
-    package com.example.soschincha.ui.theme
+package com.example.soschincha.ui.theme
 
-    import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Color
 
-    val Purple80 = Color(0xFFD0BCFF)
-    val PurpleGrey80 = Color(0xFFCCC2DC)
-    val Pink80 = Color(0xFFEFB8C8)
+val Purple80 = Color(0xFFD0BCFF)
+val PurpleGrey80 = Color(0xFFCCC2DC)
+val Pink80 = Color(0xFFEFB8C8)
 
-    val Purple40 = Color(0xFF6650a4)
-    val PurpleGrey40 = Color(0xFF625b71)
-    val Pink40 = Color(0xFF7D5260)
+val Purple40 = Color(0xFF6650a4)
+val PurpleGrey40 = Color(0xFF625b71)
+val Pink40 = Color(0xFF7D5260)
 
-    val Blanco = Color(0xFFFFFFFF)
-
-    val ROscuro = Color(0xFFC60222)
+val Blanco = Color(0xFFFFFFFF)
+val Negro = Color(0xFF000000)
+val Gris = Color(0xFF7E7E7E)
+val ROscuro = Color(0xFFC60222)
 
